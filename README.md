@@ -13,7 +13,7 @@ Then install a tool:
 | Tool | Install | Status |
 | --- | --- | --- |
 | [siphon](https://github.com/nixrajput/siphon) - backup, restore and sync for databases | `scoop install nixrajput/siphon` | available |
-| keepwake | `scoop install nixrajput/keepwake` | after its first release |
+| [keepwake](https://github.com/nixrajput/keepwake) - keeps your computer awake | `scoop install nixrajput/keepwake` | available |
 
 This bucket was `nixrajput/scoop-siphon` before. If you added it with that address, you do not have to do anything. GitHub forwards the old address.
 
