@@ -1,19 +1,19 @@
 {
-    "version": "1.0.7",
+    "version": "1.0.8",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nixrajput/siphon/releases/download/v1.0.7/siphon_1.0.7_windows_amd64.zip",
+            "url": "https://github.com/nixrajput/siphon/releases/download/v1.0.8/siphon_1.0.8_windows_amd64.zip",
             "bin": [
                 "siphon.exe"
             ],
-            "hash": "c05cbdc8ff56b50a412556c2db513727478b7f27a53df1de78cb0f0041907733"
+            "hash": "db38d812672b2460f2b39e0417faa618c5758212747f7acb238133274a422d33"
         },
         "arm64": {
-            "url": "https://github.com/nixrajput/siphon/releases/download/v1.0.7/siphon_1.0.7_windows_arm64.zip",
+            "url": "https://github.com/nixrajput/siphon/releases/download/v1.0.8/siphon_1.0.8_windows_arm64.zip",
             "bin": [
                 "siphon.exe"
             ],
-            "hash": "691405d1852203d25b8c8313491f42a5dc1fae91ff53bc9869a401a301f1c0df"
+            "hash": "67c54b35945fbf76b43891ca7fd0b30774f5d41a2d60ad1c4df029be806ff509"
         }
     },
     "homepage": "https://github.com/nixrajput/siphon",
